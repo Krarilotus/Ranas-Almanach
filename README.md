@@ -3,7 +3,7 @@
 # Widmung
 *Diesen Almanach widme ich meinem Weggefährten und Herzenströster, Kapitän Caelion, der einst mit Sturm und Segel auf Taurë-Siríon strandete und inmitten aller Gefahren meine große Liebe fand. Möge er stets die Kraft finden sich selbst zu bewahren.*
 
-*Und an unsere Tochter Lira, die fern dieser Küsten aufwächst: Mögen diese Seiten dich eines Tages führen, wenn du je die Spur deiner Mutter suchst — und hoffentlich die Wunder dieser Insel ebenso sehr liebst, wie ich es tat.*
+*Und an unsere Tochter Lira, die fern dieser Küsten aufwächst: Mögen diese Seiten dich eines Tages führen, wenn du je die Spur deiner Mutter suchst - und hoffentlich die Wunder dieser Insel ebenso sehr liebst, wie ich es tat.*
 
 **Rana**
 
